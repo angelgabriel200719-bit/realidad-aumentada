@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Realidad Expandida</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg-dark: #0a0a0a;
+      --bg-light: #ffffff;
+      --accent: #7f00ff;
+      --highlight: #00f0ff;
+      --font-title: 'Rajdhani', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--bg-light);
+      font-family: var(--font-title);
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+    }
+
+    header h1 {
+      font-size: 4em;
+      color: var(--highlight);
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: var(--accent);
+    }
+
+    nav {
+      background-color: #111;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: var(--bg-light);
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--highlight);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2.5em;
+      color: var(--accent);
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--highlight);
+      padding-bottom: 10px;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      padding: 30px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(127, 0, 255, 0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      position: relative;
+      padding-left: 25px;
+    }
+
+    ul li::before {
+      content: "🧠";
+      position: absolute;
+      left: 0;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    form input, form textarea {
+      background-color: #2c2c2c;
+      color: var(--bg-light);
+    }
+
+    form button {
+      background-color: var(--accent);
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background-color: var(--highlight);
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--bg-light);
+    }
+
+    footer a {
+      color: var(--accent);
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-vr-cardboard"></i> Realidad Expandida</h1>
+    <p>Fusionando el mundo físico con el digital</p>
+  </header>
+
+  <nav>
+    <a href="#que-es">¿Qué es la RA?</a>
+    <a href="#usos">Usos</a>
+    <a href="#tecnologia">Tecnología</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="que-es">
+    <h2>¿Qué es la Realidad Aumentada?</h2>
+    <div class="card">
+      <p>La realidad aumentada (RA) es una tecnología que superpone elementos digitales —como imágenes, sonidos o datos— sobre el mundo real, creando una experiencia interactiva y enriquecida. A diferencia de la realidad virtual, la RA no reemplaza el entorno físico, sino que lo complementa.</p>
+      <ul>
+        <li>Combina lo físico y lo digital en tiempo real</li>
+        <li>Usa cámaras, sensores y algoritmos</li>
+        <li>Se aplica en educación, medicina, diseño, entretenimiento y más</li>
+      </ul>
+      <img src="https://cdn.pixabay.com/photo/2020/06/18/10/53/augmented-reality-5318910_1280.jpg" alt="Realidad Aumentada">
+    </div>
+  </section>
+
+  <section id="usos">
+    <h2>Usos de la RA</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Educación:</strong> libros interactivos, simulaciones científicas</li>
+        <li><strong>Medicina:</strong> visualización de órganos, entrenamiento quirúrgico</li>
+        <li><strong>Arquitectura:</strong> modelos 3D sobre planos reales</li>
+        <li><strong>Retail:</strong> probadores virtuales, catálogos animados</li>
+        <li><strong>Gaming:</strong> experiencias inmersivas como Pokémon GO</li>
+      </ul>
+      <img src="https://cdn.pixabay.com/photo/2020/06/18/10/53/augmented-reality-5318911_1280.jpg" alt="Usos RA">
+    </div>
+  </section>
+
+  <section id="tecnologia">
+    <h2>Tecnología detrás de la RA</h2>
+    <div class="card">
+      <p>La RA utiliza una combinación de hardware y software para detectar el entorno y superponer contenido digital:</p>
+      <ul>
+        <li>Sensores de profundidad y movimiento</li>
+        <li>Cámaras RGB y infrarrojas</li>
+        <li>Procesamiento en tiempo real con IA</li>
+        <li>Plataformas como ARKit, ARCore, Vuforia</li>
+      </ul>
+      <img src="https://cdn.pixabay.com/photo/2020/06/18/10/53/augmented-reality-5318912_1280.jpg" alt="Tecnología RA">
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos destacados</h2>
+    <div class="card">
+      <ul>
+        <li>Google Lens: reconocimiento visual inteligente</li>
+        <li>Snapchat Lenses: filtros interactivos en tiempo real</li>
+        <li>Microsoft HoloLens: gafas de RA para industria</li>
+        <li>IKEA Place: visualiza muebles en tu casa</li>
+        <li>Quiver: colorea y trae dibujos a la vida</li>
+      </ul>
+      <img src="https://cdn.pixabay.com/photo/2020/06/18/10/53/augmented-reality-5318913_1280.jpg" alt="Proyectos RA">
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="card">
+      <p>¿Quieres colaborar, aprender más o mostrar tu proyecto? ¡Escríbenos!</p>
+      <form>
+                <input type="text" placeholder="Tu nombre completo" required>
+        <input type="email" placeholder="Tu correo electrónico" required>
+        <textarea rows="5" placeholder="Tu mensaje o idea brillante..." required></textarea>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+      </form>
+      <img src="https://cdn.pixabay.com/photo/2021/06/06/10/59/artificial-intelligence-6316178_1280.jpg" alt="Contacto RA">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Realidad Expandida. Todos los derechos reservados.</p>
+    <p>
+      <a href="https://twitter.com"><i class="fab fa-twitter"></i> Twitter</a>
+      <a href="https://instagram.com"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://linkedin.com"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="mailto:hola@realidadexpandida.com"><i class="fas fa-envelope"></i> Email</a>
+    </p>
+    <p style="margin-top: 10px; font-size: 0.9em; color: #888;">
+      Hecho con 💜 y visión aumentada por Gabriel
+    </p>
+  </footer>
+</body>
+</html>
